@@ -1,7 +1,11 @@
 # Thesis title
+
 Author, institute, date
+
 Level (Summer Student, Masters, PhD)
+
 DOI or other link
+
 Short summary or just copy the abstract
 
 
