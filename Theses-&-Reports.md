@@ -4,7 +4,7 @@
 
 Sam Hill, University of Manchester, January 2024
 
-Semester 1, Mphys
+Semester 1, MPhys
 
 **Host link:** https://doi.org/10.5281/zenodo.10777008
 
