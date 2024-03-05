@@ -6,7 +6,7 @@ Sam Hill, University of Manchester, January 2024
 
 Semester 1, Mphys
 
-Host link: https://doi.org/10.5281/zenodo.10777008
+**Host link:** https://doi.org/10.5281/zenodo.10777008
 
 **TL;DR:** Comparable results out of online and offline compression on the ExaFEL dataset; quality of reconstruction is better for images of the same particle
 
@@ -18,11 +18,11 @@ Axel Gallén, Lund University, June 2023
 
 Masters thesis
 
-Host link: https://lup.lub.lu.se/student-papers/search/publication/9117991
+**Host link:** https://lup.lub.lu.se/student-papers/search/publication/9117991
 
 **TL;DR:** 
 
-Abstract: A common problem across scientific fields and industries is data storage. This thesis presents an open-source lossy data compression tool with its foundation in Machine Learning - Baler. Baler has been used to compress High Energy Physics (HEP) data, and initial compression tests on Computational Fluid Dynamics (CFD) toy data have been performed. For HEP, a compression ratio of R = 1.6 has generated reconstructions that can be deemed sufficiently accurate for physics analysis. In contrast, CFD data compression has successfully yielded sufficient results for a significantly lower compression ratio, R = 88. Baler’s reconstruction accuracy at different compression ratios has been compared to a lossless compression method, gzip, and a lossy compression method, Principal Component Analysis (PCA), with case-wise larger compression ratios over gzip; and accuracy at the same compression ratio overall exceeding that of PCA.
+**Abstract:** A common problem across scientific fields and industries is data storage. This thesis presents an open-source lossy data compression tool with its foundation in Machine Learning - Baler. Baler has been used to compress High Energy Physics (HEP) data, and initial compression tests on Computational Fluid Dynamics (CFD) toy data have been performed. For HEP, a compression ratio of R = 1.6 has generated reconstructions that can be deemed sufficiently accurate for physics analysis. In contrast, CFD data compression has successfully yielded sufficient results for a significantly lower compression ratio, R = 88. Baler’s reconstruction accuracy at different compression ratios has been compared to a lossless compression method, gzip, and a lossy compression method, Principal Component Analysis (PCA), with case-wise larger compression ratios over gzip; and accuracy at the same compression ratio overall exceeding that of PCA.
 
 # Autoencoder Compression in High Energy Physics
 
@@ -30,11 +30,11 @@ Sten Astrand, Lund University, December 2021
 
 Masters thesis
 
-Host link: https://lup.lub.lu.se/student-papers/search/publication/9075881
+**Host link:** https://lup.lub.lu.se/student-papers/search/publication/9075881
 
 **TL;DR:** Jet correlations don’t help that much with compression
 
-Abstract: A common problem across scientific fields and industries is data storage. This thesis presents an open-source lossy data compression tool with its foundation in Machine Learning - Baler. Baler has been used to compress High Energy Physics (HEP) data, and initial compression tests on Computational Fluid Dynamics (CFD) toy data have been performed. For HEP, a compression ratio of R = 1.6 has generated reconstructions that can be deemed sufficiently accurate for physics analysis. In contrast, CFD data compression has successfully yielded sufficient results for a significantly lower compression ratio, R = 88. Baler’s reconstruction accuracy at different compression ratios has been compared to a lossless compression method, gzip, and a lossy compression method, Principal Component Analysis (PCA), with case-wise larger compression ratios over gzip; and accuracy at the same compression ratio overall exceeding that of PCA.
+**Abstract:** A common problem across scientific fields and industries is data storage. This thesis presents an open-source lossy data compression tool with its foundation in Machine Learning - Baler. Baler has been used to compress High Energy Physics (HEP) data, and initial compression tests on Computational Fluid Dynamics (CFD) toy data have been performed. For HEP, a compression ratio of R = 1.6 has generated reconstructions that can be deemed sufficiently accurate for physics analysis. In contrast, CFD data compression has successfully yielded sufficient results for a significantly lower compression ratio, R = 88. Baler’s reconstruction accuracy at different compression ratios has been compared to a lossless compression method, gzip, and a lossy compression method, Principal Component Analysis (PCA), with case-wise larger compression ratios over gzip; and accuracy at the same compression ratio overall exceeding that of PCA.
 
 # Deep autoencoders for ATLAS data compression
 
@@ -42,7 +42,7 @@ George Dialektakis, August 2021
 
 Google Summer of Code 2021 Report
 
-Host link: https://github.com/Autoencoders-compression-anomaly/Deep-Autoencoders-Data-Compression-GSoC-2021/blob/main/report.pdf
+**Host link:** https://github.com/Autoencoders-compression-anomaly/Deep-Autoencoders-Data-Compression-GSoC-2021/blob/main/report.pdf
 
 **TL;DR:** Sparse autoencoders with min-max normalization have the best performance
 
@@ -54,7 +54,7 @@ Love Kildetoft, Lund University, June 2021
 
 Bachelors thesis
 
-Host link: https://lup.lub.lu.se/student-papers/search/publication/9049610
+**Host link:** https://lup.lub.lu.se/student-papers/search/publication/9049610
 
 **TL;DR:** 
 
@@ -66,7 +66,7 @@ Honey Gupta, Lund University, August 2020
 
 Google Summer of Code 2020 Report
 
-Host links: 
+**Host links:**  
 https://medium.com/@hn.gpt1/deep-compression-for-high-energy-physics-data-google-summer-of-code20-3dea5acc7bcf
 https://drive.google.com/file/d/159QRCM8-c3FUy-y6c0-SHkgtbNJNr9H8/view
 
@@ -80,7 +80,7 @@ Eric Wulff, Lund University, February 2020
 
 Masters thesis
 
-Host link: https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9004751&fileOId=9004752
+**Host link:** https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9004751&fileOId=9004752
 
 **TL;DR:** Initial work on the idea of jet-level compression and definition of the network parameters using rough hyperparameter scan
 
@@ -92,7 +92,7 @@ Erik Wallin, Lund University, June 2020
 
 Bachelors thesis
 
-Host link: https://lup.lub.lu.se/student-papers/search/publication/9012882
+**Host link:** https://lup.lub.lu.se/student-papers/search/publication/9012882
 
 **TL;DR:** We have good results from the float truncation as well, so this is one of our “benchmarks to beat” 
 
@@ -104,7 +104,7 @@ Steb Åstrand, Lund University, March 2022
 
 Bachelors thesis
 
-Host link: https://lup.lub.lu.se/student-papers/search/publication/9075881
+**Host link:** https://lup.lub.lu.se/student-papers/search/publication/9075881
 
 **TL;DR:** Jet correlations don’t help that much with compression 
 
@@ -121,7 +121,7 @@ Jessica Lastow, Lund University, April 2021
 
 Bachelors thesis
 
-Host link: https://lup.lub.lu.se/student-papers/search/publication/9041079
+**Host link:** https://lup.lub.lu.se/student-papers/search/publication/9041079
 
 **TL;DR:** Work in very early stages and no outstanding results in terms of performance of distinguishing signal wrt background, but we now have the tools to pre-process images of jets 
 
