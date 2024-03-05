@@ -4,7 +4,7 @@ Sam Hill, University of Manchester, January 2024
 
 Semester 1, Mphys
 
-[10.5281/zenodo.10777008](https://doi.org/10.5281/zenodo.10777008)
+Host link: https://doi.org/10.5281/zenodo.10777008
 
 TL;DR:
 
@@ -16,7 +16,7 @@ George Dialektakis, August 2021
 
 Google Summer of Code 2021 Report
 
-[10.5281/zenodo.10777008](https://doi.org/10.5281/zenodo.10777008)
+Host link: https://github.com/Autoencoders-compression-anomaly/Deep-Autoencoders-Data-Compression-GSoC-2021/blob/main/report.pdf
 
 TL;DR:
 
@@ -28,6 +28,8 @@ Love Kildetoft, Lund University, June 2021
 
 Bachelors thesis
 
+Host link: https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9049610&fileOId=9049621
+
 TL;DR:
 
 Data compression methods allow more data to be stored within a certain storage framework while still keeping the characteristics of the data in question. At the Large Hadron Collider on the grounds of CERN in Switzerland, limited data storage capability is and has always been an urgent problem. At the ATLAS experiment, one technique which allows researchers to save more data within the same storage framework is so called trigger level analysis [TLA]. This thesis work explores float truncation based data compression as an improvement to TLA. It is shown that this compression technique is promising for compressing several variables from TLA datasets, while however generating artifacts in the compressed distributions. This phenomenon is known as double quantization. It is explained how this effect is more or less unavoidable as it is an effect always present when discretizing a continuous distribution several times in succession. Furthermore, this thesis work explores the applicability of chaining float-truncation tech- niques with machine learning techniques (so called autoencoder compression). It is shown that the original dataset is still well represented after applying the two techniques in succesion.
@@ -37,6 +39,8 @@ Data compression methods allow more data to be stored within a certain storage f
 Honey Gupta, Lund University, August 2020
 
 Google Summer of Code 2020 Report
+
+Host link: 
 
 TL;DR:
 
