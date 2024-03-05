@@ -1,3 +1,4 @@
-Welcome to the baler wiki!
+Welcome to the Baler Wiki!
 
-[Theses](Theses.md)
+
+[Theses & Reports](https://github.com/baler-collaboration/baler/wiki/Theses-&-Reports)
