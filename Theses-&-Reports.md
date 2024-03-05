@@ -20,7 +20,7 @@ Masters thesis
 
 **Host link:** https://lup.lub.lu.se/student-papers/search/publication/9117991
 
-**TL;DR:** 
+**TL;DR:** Trained an autoencoder model to achieve reconstructed distributions sufficiently good for HEP data at a compression ratio of 1.6; negligible auxiliary data. For CFD compression ratios, we beat gzip substantially, but the auxiliary data file size issue becomes a issue.
 
 **Abstract:** A common problem across scientific fields and industries is data storage. This thesis presents an open-source lossy data compression tool with its foundation in Machine Learning - Baler. Baler has been used to compress High Energy Physics (HEP) data, and initial compression tests on Computational Fluid Dynamics (CFD) toy data have been performed. For HEP, a compression ratio of R = 1.6 has generated reconstructions that can be deemed sufficiently accurate for physics analysis. In contrast, CFD data compression has successfully yielded sufficient results for a significantly lower compression ratio, R = 88. Baler’s reconstruction accuracy at different compression ratios has been compared to a lossless compression method, gzip, and a lossy compression method, Principal Component Analysis (PCA), with case-wise larger compression ratios over gzip; and accuracy at the same compression ratio overall exceeding that of PCA.
 
